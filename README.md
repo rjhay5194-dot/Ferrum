@@ -107,3 +107,4 @@ The 26.3 build needs JDK 25; the 1.21.11 build works with JDK 21 or newer.
 ## License
 
 MIT, see [LICENSE](LICENSE). Ferrum contains no code from Sodium, Embeddium or other renderer mods.
+
